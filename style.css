@@ -24,3 +24,4 @@ h3 { font-size: 17px; margin: 0 0 6px; }
 footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
 .doc h2 { font-size: 20px; margin-top: 28px; }
 .doc p, .doc li { color: #333; }
+.buy { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: 600; }
